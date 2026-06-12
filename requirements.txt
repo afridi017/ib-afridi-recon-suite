@@ -1,0 +1,15 @@
+# IB Afridi Recon Suite - Python Requirements
+# Install: pip3 install -r requirements.txt
+
+# No external Python packages needed!
+# All modules used are Python built-ins:
+#   - socket    (port scanning, IP resolution)
+#   - subprocess (system commands)
+#   - threading  (multi-threaded scanning)
+#   - ipaddress  (subnet calculator)
+#   - json       (API response parsing)
+#   - datetime   (log timestamps)
+#   - os, sys, time  (system utilities)
+
+# System tools required (install via apt):
+#   sudo apt install curl whois dnsutils -y

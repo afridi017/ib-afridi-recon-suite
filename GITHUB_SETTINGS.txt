@@ -1,0 +1,36 @@
+# GitHub Repo Settings - IB Afridi Recon Suite
+# Yeh values GitHub par manually set karna hai
+# ================================================
+
+REPO NAME:
+  ib-afridi-recon-suite
+
+DESCRIPTION (About section mein paste karo):
+  🛡️ A terminal-based ethical hacking & reconnaissance toolkit built for Kali Linux. Features: IP Geo Lookup, Port Scanner, DNS Enum, Whois, Banner Grabbing & more. Made by IB Afridi 🇵🇰
+
+WEBSITE (optional):
+  https://ib-afridi.netlify.app
+
+TOPICS (GitHub par "Topics" mein add karo - ek ek karke):
+  ethical-hacking
+  kali-linux
+  python
+  recon
+  penetration-testing
+  cybersecurity
+  port-scanner
+  dns-enumeration
+  network-scanner
+  whois
+  banner-grabbing
+  infosec
+  security-tools
+  python3
+  terminal
+
+# ================================================
+# GitHub par Social Preview image ke liye:
+# Settings > General > Social Preview
+# Ek dark background wali image upload karo
+# with "IB Afridi Recon Suite" text
+# ================================================
